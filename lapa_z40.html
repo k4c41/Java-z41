@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="UTF-8">
+<title>Łapacz Z40_JS</title>
+</head>
+
+<body>
+
+<div style="color:red;font-size:50px;">
+
+<script>
+
+var x = prompt("podaj argument x=","");
+var x_lap = parseFloat(x);
+
+document.write("wykonał Kacper Łapacz<br>");
+document.write("czytany argument x = " + x_lap + "<br>");
+
+function f_lap(x_lap)
+{
+if(x_lap >= 1)
+{
+return 1;
+}
+
+if(x_lap >= -2 && x_lap < 1)
+{
+return x_lap * x_lap;
+}
+
+if(x_lap < -2)
+{
+return 4;
+}
+}
+
+var wynik = f_lap(x_lap);
+
+document.write("f(x) = " + wynik.toFixed(2) + "<br>");
+
+</script>
+
+</div>
+
+</body>
+</html>
+
+<!--  Łapacz Z40_JS  -->
